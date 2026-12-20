@@ -2,7 +2,7 @@
 
 ## Current source evidence — 2026-12-20
 
-**Current main:** `62f71e898601b47b0b47e2b57fefa490d1255862`. Exact-main CI and Governance workflows passed.
+**Application-code commit audited:** `62f71e898601b47b0b47e2b57fefa490d1255862`. This README status addition is documentation-only. Exact-main CI and Governance workflows passed.
 
 This repository proves the portable evidence/reconciliation contract and local tests. The interactive operator UI and persistent entities belong to the separately identified Base44 app. No live Base44 runtime, production integration, or current portfolio-wide evidence feed is established by these repository checks. Living Truth remains separate from Entitled.
 
